@@ -84,9 +84,7 @@ real-world projects.
 
 ## 🚀 Featured Projects
 
-### Lucky Jewels
-
-![Live](https://img.shields.io/badge/●_Live-14532D?style=flat-square)
+### Lucky Jewels ![Live](https://img.shields.io/badge/●_Live-14532D?style=flat-square)
 
 A full-stack e-commerce platform developed for a
 real-world jewellery business.
