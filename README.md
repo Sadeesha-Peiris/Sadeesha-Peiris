@@ -84,16 +84,14 @@ real-world projects.
 
 ## 🚀 Featured Projects
 
-### Lucky Jewels ![Live](https://img.shields.io/badge/●_Live-14532D?style=flat-square)
+### Lucky Jewels   ![Live](https://img.shields.io/badge/●_Live-14532D?style=flat-square)
 
 A full-stack e-commerce platform developed for a
 real-world jewellery business.
 
 [![Visit Website](https://img.shields.io/badge/Visit_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://luckyjewels.lk)
 
-### AI-Powered NOC Platform
-
-![In Development](https://img.shields.io/badge/●_In_Development-6D28D9?style=flat-square)
+### AI-Powered NOC Platform   ![In Development](https://img.shields.io/badge/●_In_Development-6D28D9?style=flat-square)
 
 A collaborative university project focused on
 intelligent network infrastructure monitoring,
