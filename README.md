@@ -1,7 +1,7 @@
 ﻿
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05070D,50:142B62,100:4C1D95&height=190&section=header&text=Sadeesha%20Peiris&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=43&desc=Information%20Technology%20Undergraduate&descSize=16&descAlignY=72" alt="Sadeesha Peiris"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05070D,50:142B62,100:4C1D95&height=190&section=header&text=Sadeesha%20Peiris&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=43&desc=Undergraduate,%20BSc%20(Hons)%20in%20Information%20Technology&descSize=16&descAlignY=72" alt="Sadeesha Peiris"/>
 
 <br/>
 
