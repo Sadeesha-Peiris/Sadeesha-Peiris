@@ -78,7 +78,7 @@ real-world projects.
 ### Lucky Jewels | e-commerce Website  ![Live](https://img.shields.io/badge/●_Live-14532D?style=flat-square)
 
 <i>A full-stack e-commerce platform developed for a
-real-world gold plated jewellery business.</i>    [Visit Website](https://luckyjewels.lk)
+real-world gold plated jewellery business.</i>    [Visit luckyjewels.lk](https://luckyjewels.lk)
 
 ### AI-Powered NOC Platform   ![In Development](https://img.shields.io/badge/●_In_Development-6D28D9?style=flat-square)
 
