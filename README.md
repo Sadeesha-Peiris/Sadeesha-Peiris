@@ -30,7 +30,7 @@ real-world projects.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,python,php,html,css,react,tailwind,vite,nodejs,mysql,cloudflare,linux,ubuntu,git,github,ai,ps&theme=dark&perline=7" alt="Java, JavaScript, Python, PHP, HTML, CSS, React, Tailwind CSS, Vite, Node.js, MySQL, SQLite, Cloudflare, Linux, Ubuntu, Git, Illustrator, Photoshop"/>
+<img src="https://skillicons.dev/icons?i=java,js,python,php,html,css,react,tailwind,vite,nodejs,mysql,cloudflare,linux,ubuntu,git,github,ai,ps&theme=dark&perline=6" alt="Java, JavaScript, Python, PHP, HTML, CSS, React, Tailwind CSS, Vite, Node.js, MySQL, SQLite, Cloudflare, Linux, Ubuntu, Git, Illustrator, Photoshop"/>
 
 </div>
 
