@@ -36,7 +36,7 @@ real-world projects.
 
 ---
 
-## Education & Qualifications
+## 🎓 Education & Qualifications
 <div align="center">
 <table>
 <tr>
