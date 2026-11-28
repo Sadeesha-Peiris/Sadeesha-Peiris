@@ -97,7 +97,7 @@ alert processing and incident management.</i>
   <img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05070D,50:2563EB,100:6D28D9&height=8&section=footer" alt=""/>
 
