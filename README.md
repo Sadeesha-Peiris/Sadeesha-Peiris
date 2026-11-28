@@ -34,8 +34,6 @@ real-world projects.
 
 </div>
 
----
-
 ## Education & Qualifications
 <div align="center">
 <table>
@@ -70,22 +68,22 @@ real-world projects.
 </tr>
 </table>
 </div>
----
+
 
 ## 🚀 Featured Projects
 
-### Lucky Jewels   ![Live](https://img.shields.io/badge/●_Live-14532D?style=flat-square)
+### Lucky Jewels | e-commerce Website  ![Live](https://img.shields.io/badge/●_Live-14532D?style=flat-square)
 
-A full-stack e-commerce platform developed for a
-real-world jewellery business.
+<i>A full-stack e-commerce platform developed for a
+real-world jewellery business.</i>
 
 [![Visit Website](https://img.shields.io/badge/Visit_Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://luckyjewels.lk)
 
 ### AI-Powered NOC Platform   ![In Development](https://img.shields.io/badge/●_In_Development-6D28D9?style=flat-square)
 
-A collaborative university project focused on
+<i>A collaborative university project focused on
 intelligent network infrastructure monitoring,
-alert processing and incident management.
+alert processing and incident management.</i>
 
 ---
 
