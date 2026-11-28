@@ -60,8 +60,7 @@ real-world projects.
 ### University of Moratuwa
 
 **Bachelor of Science Honours in Information Technology (BScHons (IT))**
-
-Information Technology | Undergraduate
+Undergraduate
 
 </td>
 </tr>
