@@ -80,7 +80,7 @@ real-world projects.
 <i>A full-stack e-commerce platform developed for a
 real-world gold plated jewellery business.</i>        [[Visit luckyjewels.lk]](https://luckyjewels.lk)
 
-### AI-Powered NOC Platform   ![In Development](https://img.shields.io/badge/●_In_Development-EAB308?style=flat-square)
+### AI-Powered NOC Platform   ![In Development](https://img.shields.io/badge/●_In_Development-6D28D9?style=flat-square)
 
 <i>A collaborative university project focused on
 intelligent network infrastructure monitoring,
