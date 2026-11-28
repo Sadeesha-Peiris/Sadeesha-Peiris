@@ -86,6 +86,14 @@ real-world gold plated jewellery business.</i>        [[Visit luckyjewels.lk]](h
 intelligent network infrastructure monitoring,
 alert processing and incident management.</i>
 
+
+### Offline Electronic Voting Machine    ![Completed](https://img.shields.io/badge/●_Completed-6D28D9?style=flat-square)
+
+A hardware-based offline voting system designed
+for small-scale elections, integrating embedded
+hardware and software to facilitate voting and
+automated vote counting without internet connectivity.
+
 ---
 
 <div align="center">
