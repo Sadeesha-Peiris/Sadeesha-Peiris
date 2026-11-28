@@ -4,16 +4,8 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:05070D,50:142B62,100:4C1D95&height=190&section=header&text=Sadeesha%20Peiris&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=43&desc=Undergraduate,%20BSc%20(Hons)%20in%20Information%20Technology&descSize=16&descAlignY=72" alt="Sadeesha Peiris"/>
 
 <br/>
-
-🟢 **Available to contact or hire**
-
 <br/>
 
-<a href="https://www.linkedin.com/in/sadeeshapeiris23/">
-  <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/Sadeesha-Peiris">
-  <img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
