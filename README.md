@@ -24,22 +24,20 @@ developing practical solutions and continuously
 expanding my technical knowledge through
 real-world projects.
 
-📍 Sri Lanka
-
 ---
 
 ## 💻 Tech Stack & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,python,php,html,css,react,tailwind,vite,nodejs,mysql,sqlite,cloudflare,linux,ubuntu,git,github,ai,ps&theme=dark&perline=7" alt="Java, JavaScript, Python, PHP, HTML, CSS, React, Tailwind CSS, Vite, Node.js, MySQL, SQLite, Cloudflare, Linux, Ubuntu, Git, GitHub, Illustrator, Photoshop"/>
+<img src="https://skillicons.dev/icons?i=java,js,python,php,html,css,react,tailwind,vite,nodejs,mysql,cloudflare,linux,ubuntu,git,github,ai,ps&theme=dark&perline=7" alt="Java, JavaScript, Python, PHP, HTML, CSS, React, Tailwind CSS, Vite, Node.js, MySQL, SQLite, Cloudflare, Linux, Ubuntu, Git, Illustrator, Photoshop"/>
 
 </div>
 
 ---
 
 ## Education & Qualifications
-
+<div align="center">
 <table>
 <tr>
 <td align="center" width="75">
@@ -71,7 +69,7 @@ real-world projects.
 </td>
 </tr>
 </table>
-
+</div>
 ---
 
 ## 🚀 Featured Projects
