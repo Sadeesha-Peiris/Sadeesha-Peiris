@@ -89,10 +89,10 @@ alert processing and incident management.</i>
 
 ### Offline Electronic Voting Machine    ![Completed](https://img.shields.io/badge/●_Completed-14532D?style=flat-square)
 
-A hardware-based offline voting system designed
+<i>A hardware-based offline voting system designed
 for small-scale elections, integrating embedded
 hardware and software to facilitate voting and
-automated vote counting without internet connectivity.
+automated vote counting without internet connectivity.</i>
 
 ---
 
